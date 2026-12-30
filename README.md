@@ -4,6 +4,8 @@ Last Wi-Fi keeps the parts of an assignment you can do offline in one HTML file,
 
 [Download the Cosmo Hacks demo and sample offline pack](https://github.com/inxxyth/last-wifi/releases/tag/cosmo-hacks-2027).
 
+[Download the classroom pilot kit and local builder](https://github.com/inxxyth/last-wifi/releases/tag/v0.1.0). See the [pilot guide](pilot/README.md) for a school-device rehearsal and an anonymous tally sheet.
+
 ## Import a PDF and build a pack
 
 1. With Node 24.2 or newer, run `npm ci`, `npm run build`, and `npm run preview`. The dependency install needs a connection the first time. The built preview runs from localhost with Wi-Fi off.
@@ -30,3 +32,7 @@ For the browser test, install the Python Playwright package in your development 
 Run `npm run build` and `python tests/pdf_import_browser.py` to test the production PDF builder over loopback. The test blocks off-device browser requests and covers import, link detection, edits, export, draft restoration in an exported pack, and textless and malformed input.
 
 The [submission handoff](submission/README.md) includes the Devpost description, AI disclosure, and judge reproduction steps.
+
+## License
+
+Last Wi-Fi is available under the [MIT License](LICENSE). See the [third-party notices](THIRD-PARTY-NOTICES.md) for bundled dependencies and fonts.

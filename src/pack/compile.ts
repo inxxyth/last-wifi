@@ -1,6 +1,6 @@
 import type { Assignment } from "./assignment.mts";
 
-type ReaderSources = { template: string; reader: string; styles: string };
+type ReaderSources = { template: string; reader: string; styles: string; license: string };
 
 async function sha256(text: string) {
   return new Uint8Array(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text)));
@@ -30,6 +30,7 @@ export async function compilePack(assignment: Assignment, sources: ReaderSources
   const replacements: Record<string, string> = {
     SCRIPT_HASH: cspHash(readerHash),
     STYLE_HASH: cspHash(stylesHash),
+    LICENSE: sources.license.trimEnd(),
     STYLES: styles,
     READER: reader,
     PACK_DATA: JSON.stringify(pack).replaceAll("<", "\\u003c"),

@@ -5,6 +5,7 @@ import { compilePack } from "../pack/compile.ts";
 import template from "../pack/reader.html?raw";
 import reader from "../pack/reader.js?raw";
 import styles from "../pack/reader.css?raw";
+import license from "../../LICENSE?raw";
 import { readPdf } from "./pdf.ts";
 import { suggestQuestions, type ReviewedQuestion, type SourcePage } from "./review.ts";
 import "./style.css";
@@ -114,7 +115,7 @@ function App() {
         ],
         reviewNotes,
       };
-      const content = await compilePack(assignment, { template, reader, styles });
+      const content = await compilePack(assignment, { template, reader, styles, license });
       const file = new Blob([content], { type: "text/html;charset=utf-8" });
       if (file.size > 20 * 1024 * 1024) throw new Error("This pack exceeds 20 MB. Try a PDF with fewer pages.");
       const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);

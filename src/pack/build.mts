@@ -8,9 +8,10 @@ const [template, reader, styles] = await Promise.all(
     readFile(new URL(name, import.meta.url), "utf8").then((text) => text.replaceAll("\r\n", "\n")),
   ),
 );
+const license = await readFile(new URL("../../LICENSE", import.meta.url), "utf8");
 
 export async function writePack(output: string) {
-  const html = await compilePack(assignment, { template, reader, styles });
+  const html = await compilePack(assignment, { template, reader, styles, license });
   await mkdir(dirname(output), { recursive: true });
   await writeFile(output, html);
 }

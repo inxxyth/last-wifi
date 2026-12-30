@@ -9,6 +9,7 @@ __pycache__/
 /BUILD-PLAN.md
 /submission/*.zip
 /submission/*.mp4
+/pilot/*.zip
 /.agents/
 /.aws/
 /.codex/
