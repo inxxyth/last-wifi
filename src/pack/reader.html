@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src '__SCRIPT_HASH__'; style-src '__STYLE_HASH__'; img-src data:; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Last Wi-Fi · Offline pack</title>
+  <style>__STYLES__</style>
+</head>
+<body>
+  <main>
+    <header class="masthead">
+      <strong class="brand">Last Wi-Fi</strong>
+      <span class="pack-label">Offline pack</span>
+    </header>
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">Assignment</h1>
+      <p id="instructions"></p>
+    </section>
+    <noscript><p>The reader needs JavaScript enabled to open the assignment and restore drafts.</p></noscript>
+    <div class="layout">
+      <aside aria-label="Assignment resources">
+        <section class="panel" aria-labelledby="materials-heading">
+          <h2 id="materials-heading">Materials in this pack</h2>
+          <ul id="review-notes" hidden></ul>
+          <div id="materials"></div>
+        </section>
+        <section class="panel reconnect" aria-labelledby="reconnect-heading">
+          <h2 id="reconnect-heading">When you reconnect</h2>
+          <ul id="reconnect"></ul>
+        </section>
+      </aside>
+      <section class="panel workspace" aria-labelledby="work-heading">
+        <h2 id="work-heading">Your work</h2>
+        <div id="questions"></div>
+        <div class="drafts">
+          <h3>Keep a copy of your work</h3>
+          <p>Save a JSON draft before closing. To continue, open this pack again and choose Restore draft. The text copy is for reading or turning in.</p>
+          <div class="actions">
+            <button id="save" class="primary" type="button">Save draft</button>
+            <button id="restore" type="button">Restore draft</button>
+            <button id="export" type="button">Export text</button>
+            <input id="draft-file" type="file" accept=".json,application/json" hidden>
+          </div>
+          <p id="status" role="status">Answers stay on this page until you save a draft.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script id="pack" type="application/json">__PACK_DATA__</script>
+  <script>__READER__</script>
+</body>
+</html>

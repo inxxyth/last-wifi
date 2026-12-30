@@ -1,0 +1,16 @@
+/dist/
+/.playwright/
+/test-results/
+__pycache__/
+*.last-wifi-draft.json
+
+/node_modules/
+/research/
+/BUILD-PLAN.md
+/submission/*.zip
+/submission/*.mp4
+/.agents/
+/.aws/
+/.codex/
+/.env
+/.env.*
