@@ -33,6 +33,10 @@ Run `npm run build` and `python tests/pdf_import_browser.py` to test the product
 
 The [submission handoff](submission/README.md) includes the Devpost description, AI disclosure, and judge reproduction steps.
 
+## Contributing
+
+See the [contribution guide](CONTRIBUTING.md) for reporting reproducible offline issues and testing changes.
+
 ## License
 
 Last Wi-Fi is available under the [MIT License](LICENSE). See the [third-party notices](THIRD-PARTY-NOTICES.md) for bundled dependencies and fonts.
